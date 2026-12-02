@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anjali Sharma – Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Anjali Sharma, MCA student and full-stack developer (MERN, Java, DSA) from Ahmedabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f8fc; --surface:#ffffff; --ink:#14213d; --muted:#4f5b76; --line:#d9deea;
+  --accent:#3340c4; --accent-ink:#ffffff; --mark:#f2a900;
+  --head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;
+  --body:"Figtree","Segoe UI",Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1426;--surface:#171e36;--ink:#eef1fb;--muted:#a9b3cf;--line:#2b3556;--accent:#8e9bff;--accent-ink:#0f1426;--mark:#f6b93b;}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1426;--surface:#171e36;--ink:#eef1fb;--muted:#a9b3cf;--line:#2b3556;--accent:#8e9bff;--accent-ink:#0f1426;--mark:#f6b93b;}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header.nav .wrap{display:flex;gap:20px;align-items:center;justify-content:space-between;height:56px}
+.brand{font:700 1.1rem var(--head);color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+.hero{padding:88px 0 72px}
+.hero h1{font:800 clamp(2.8rem,9vw,6.2rem)/.98 var(--head);letter-spacing:-.03em;margin:0 0 24px}
+.hero h1 span{display:block;color:var(--accent)}
+.hero p.lead{max-width:34em;font-size:1.25rem;color:var(--muted);margin:0 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.btn:hover{border-color:var(--mark)}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted)}
+.facts b{display:block;color:var(--ink);font:700 1.5rem var(--head)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,4vw,2.3rem)/1.15 var(--head);letter-spacing:-.02em;margin:0 0 28px}
+h3{font:700 1.25rem/1.3 var(--head);margin:0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media (max-width:760px){.cols{grid-template-columns:1fr}.hero{padding:56px 0 48px}}
+.skills{display:grid;gap:18px}
+.skills div{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:baseline}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+@media (max-width:560px){.skills div{grid-template-columns:1fr;gap:2px}}
+.proj{display:grid;grid-template-columns:240px 1fr;gap:12px 32px;padding:28px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj .meta{color:var(--muted);font-size:.95rem}
+.proj ul,.job ul{margin:10px 0 14px;padding-left:20px}
+.proj li,.job li{margin-bottom:6px}
+@media (max-width:760px){.proj{grid-template-columns:1fr}}
+.job{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--mark);border-radius:10px;padding:26px}
+.job .when{color:var(--muted);font-size:.95rem;margin:4px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tags span{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 10px;font-size:.88rem}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.rows small{color:var(--muted);display:block;font-size:.93rem}
+.rows time{color:var(--muted);white-space:nowrap}
+@media (max-width:560px){.rows li{flex-direction:column;gap:2px}}
+.contact p{max-width:32em;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.93rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">Anjali Sharma</a>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>Anjali Sharma <span>builds full-stack web apps.</span></h1>
+  <p class="lead">MCA student in Ahmedabad with a strong base in Java, data structures and algorithms, and the MERN stack. I also build AI agent workflows.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">See my projects</a>
+    <a class="btn ghost" href="mailto:122006anjali@gmail.com">Email me</a>
+  </div>
+  <div class="facts">
+    <div><b>300+</b>LeetCode problems solved</div>
+    <div><b>3</b>full-stack projects on GitHub</div>
+    <div><b>4</b>certificates earned</div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap cols">
+  <h2>About me</h2>
+  <div>
+    <p>I’m a Master of Computer Applications student at LDRP Institute of Technology and Research, Gandhinagar. I like turning ideas into working software, from the React interface to the Node.js API and the database behind it.</p>
+    <p>I practise problem solving on LeetCode, and at the Supervity AutoPilot Ahmedabad Hackathon I built an AI agent that automates ticket handling. I’m looking for an entry-level Software Developer or Full-Stack Developer role.</p>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd>Java, Python, JavaScript, SQL</dd></div>
+    <div><dt>Core concepts</dt><dd>Data Structures and Algorithms (DSA), Object-Oriented Programming (OOP), Problem Solving, Full-Stack Development (MERN), Responsive Web Design</dd></div>
+    <div><dt>Frontend</dt><dd>React.js, React Hooks, HTML5, CSS3, Tailwind CSS, Vite</dd></div>
+    <div><dt>Backend</dt><dd>Node.js, Express.js, RESTful API development and integration</dd></div>
+    <div><dt>Databases</dt><dd>SQL (MySQL), NoSQL (MongoDB with Mongoose)</dd></div>
+    <div><dt>AI and automation</dt><dd>AI agents, AI workflow automation, Supervity Auto</dd></div>
+    <div><dt>Tools</dt><dd>Git, GitHub, Version Control</dd></div>
+  </dl>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <article class="job">
+    <h3>Hackathon Participant, AI Workflow Automation</h3>
+    <p class="when">Supervity AutoPilot Ahmedabad Hackathon, October 2026</p>
+    <ul>
+      <li>Built an AI Employee (AI agent) on the Supervity Auto platform for omnichannel ticket intake that classifies, routes and answers tickets from a knowledge base, automating the support workflow.</li>
+      <li>Designed a 4-node agent workflow (Intake, Classify, Related and KB, Decision) and tested it end to end on live incident records.</li>
+      <li>Integrated Supabase as the system of record, logging every run to a triage_logs table and verifying results with SQL queries.</li>
+      <li>Delivered the Round 1 build within a 2-day online timeline.</li>
+    </ul>
+  </article>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <article class="proj">
+    <div><h3>E-Commerce Website</h3><p class="meta">2025</p>
+      <div class="tags"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span></div></div>
+    <div>
+      <ul>
+        <li>Developed a full-stack e-commerce application using the MERN stack with product, user and order management.</li>
+        <li>Designed and integrated RESTful APIs using Node.js and Express.js to connect the backend to the React.js frontend; modeled products, users and orders with Mongoose schemas in MongoDB.</li>
+      </ul>
+      <a href="https://github.com/sharmaAnjaliRamvilash/DUMMANA_BUTIQUE" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </article>
+  <article class="proj">
+    <div><h3>Hotel Booking Website</h3><p class="meta">2026</p>
+      <div class="tags"><span>React.js</span><span>Tailwind CSS</span><span>Vite</span></div></div>
+    <div>
+      <ul>
+        <li>Developed a responsive hotel booking frontend using reusable React.js components and Hooks, styled with Tailwind CSS.</li>
+        <li>Implemented responsive layouts that adapt smoothly across desktop, tablet and mobile screens.</li>
+      </ul>
+      <a href="https://github.com/sharmaAnjaliRamvilash/hotelbookingmanagement" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </article>
+  <article class="proj">
+    <div><h3>Blog Application</h3>
+      <div class="tags"><span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span></div></div>
+    <div>
+      <ul>
+        <li>Developed a full-stack blog application using the MERN stack for creating, managing and sharing blog posts.</li>
+        <li>Built RESTful APIs with Node.js and Express.js, connected to a React.js frontend and a MongoDB database.</li>
+      </ul>
+      <a href="https://github.com/sharmaAnjaliRamvilash/Blog-Application" target="_blank" rel="noopener">View on GitHub</a>
+    </div>
+  </article>
+</div></section>
+
+<section id="certificates"><div class="wrap cols">
+  <h2>Certificates</h2>
+  <ul class="rows">
+    <li><div>Alpha (DSA with Java)<small>Apna College, Certificate ID 692dbe58fde92515560b2f36</small></div></li>
+    <li><div>Supervity AutoPilot Ahmedabad Hackathon<small>Supervity, Certificate of Participation</small></div><time>2026</time></li>
+    <li><div>Placement Readiness Workshop<small>MCA Department, LDRP Institute of Technology and Research</small></div><time>26 Nov 2026</time></li>
+    <li><div>AWS Summit India Online<small>Amazon Web Services, Certificate of Attendance</small></div><time>26 Jun 2025</time></li>
+  </ul>
+</div></section>
+
+<section id="education"><div class="wrap cols">
+  <h2>Education</h2>
+  <ul class="rows">
+    <li><div>Master of Computer Applications (MCA)<small>LDRP Institute of Technology and Research, Gandhinagar</small></div><time>2026 – Present</time></li>
+    <li><div>Bachelor of Computer Applications (BCA)<small>Asia Pacific BCA College, Ahmedabad, SGPA 7.18 / 10</small></div><time>2023 – 2026</time></li>
+    <li><div>Higher Secondary (12th)<small>V.V. Tomar School, Ahmedabad, 89%</small></div><time>2023</time></li>
+    <li><div>Secondary (10th)<small>V.V. Tomar School, Ahmedabad, 95%</small></div><time>2021</time></li>
+  </ul>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let’s work together</h2>
+  <p>I’m open to entry-level Software Developer and Full-Stack Developer roles. The quickest way to reach me is email.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:122006anjali@gmail.com">122006anjali@gmail.com</a>
+    <a class="btn ghost" href="https://linkedin.com/in/anjalish12" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/sharmaAnjaliRamvilash" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://leetcode.com/u/SharmaAnjaliRamvilash" target="_blank" rel="noopener">LeetCode</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Anjali Sharma, Ahmedabad, Gujarat</div></footer>
+</body>
+</html>
